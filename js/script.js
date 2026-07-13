@@ -1,0 +1,1 @@
+console.log('Elders Empire site loaded');
